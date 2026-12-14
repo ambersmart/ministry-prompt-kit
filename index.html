@@ -34,16 +34,16 @@
 
   /* Top bar: matches smartmetrixdata.com */
   .topbar { background: var(--ink); color: #fff; position: relative; z-index: 5; }
-  .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 83px; }
+  .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 83px; max-width: 1320px; gap: 24px; }
   .topbar .logo img { display: block; height: 30px; width: auto; }
-  .topbar ul { list-style: none; display: flex; align-items: center; gap: 30px; margin: 0; padding: 0; }
-  .topbar ul a { color: #fff; text-decoration: none; font-size: 16px; font-weight: 600; }
-  .topbar ul a:hover { color: var(--sage); }
+  .topbar ul { list-style: none; display: flex; align-items: center; gap: clamp(12px, 1.4vw, 26px); margin: 0; padding: 0; }
+  .topbar ul a { color: #fff; text-decoration: none; font-size: clamp(13.5px, 1.1vw, 16px); font-weight: 600; white-space: nowrap; }
+  .topbar ul a:hover, .topbar ul a[aria-current] { color: var(--sage); }
   .topbar ul a.cta { background: var(--sage); color: #000; padding: 14px 26px; border-radius: 6px; font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 15px; }
   .topbar ul a.cta:hover { background: #b4c8bf; color: #000; }
   .menu-btn { display: none; background: none; border: 0; cursor: pointer; padding: 8px; }
   .menu-btn span { display: block; width: 28px; height: 2px; background: #fff; margin: 6px 0; }
-  @media (max-width: 860px) {
+  @media (max-width: 1240px) {
     .menu-btn { display: block; }
     .topbar ul { display: none; position: absolute; top: 83px; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; background: var(--ink); padding: 8px 24px 24px; }
     .topbar ul.open { display: flex; }
@@ -179,11 +179,14 @@
     <a class="logo" href="https://www.smartmetrixdata.com/"><img src="https://images.squarespace-cdn.com/content/v1/615763ef6f404d3ad0844bb9/ec4bf04b-d155-4af7-97dd-846397227763/SmartMetrix-Logo.png?format=500w" alt="Smart Metrix Data home"></a>
     <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <ul id="menu">
-      <li><a href="https://www.smartmetrixdata.com/about-us">About</a></li>
+      <li><a href="https://www.smartmetrixdata.com/">Home</a></li>
+      <li><a href="https://www.smartmetrixdata.com/fractional-cdo">How We Help</a></li>
       <li><a href="https://www.smartmetrixdata.com/client-stories">Client Stories</a></li>
+      <li><a href="https://www.smartmetrixdata.com/about-us">About Amber</a></li>
+      <li><a href="https://www.smartmetrixdata.com/speaking-workshops">Speaking &amp; Workshops</a></li>
       <li><a href="https://www.smartmetrixdata.com/what-counts">What Counts</a></li>
-      <li><a href="https://www.smartmetrixdata.com/contact-us">Contact</a></li>
-      <li><a class="cta" href="https://www.smartmetrixdata.com/contact-us">Bring a Question</a></li>
+      <li><a href="#prompts" aria-current="page">Free Prompt Kit</a></li>
+      <li><a class="cta" href="https://www.smartmetrixdata.com/contact-us">Bring us a question</a></li>
     </ul>
   </div>
 </nav>
